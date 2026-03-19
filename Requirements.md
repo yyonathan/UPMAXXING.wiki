@@ -16,7 +16,4 @@
 >Jump King gives an idea of how our games controls will work since it allows the player to move left right and up, similar to how our game will function.
 Jump King
 
-<iframe width = "560" height= "315"
-src = "https://www.youtube.com/watch?v=wjofzwaC_Oo"
-frameborder="0" allowfullscreen>
-</iframe>
+https://www.youtube.com/watch?v=wjofzwaC_Oo
