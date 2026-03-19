@@ -16,4 +16,13 @@
 >Jump King gives an idea of how our games controls will work since it allows the player to move left right and up, similar to how our game will function.
 Jump King
 
-https://www.youtube.com/watch?v=wjofzwaC_Oo
+***
+
+><p>Doodle Jump Gameplay that shows how the mechanic works and how our final product would similarly function</p>
+
+[DoodleJumpGameplay](https://www.youtube.com/watch?v=wjofzwaC_Oo)
+
+><p>An older version of mario that also shows how our 2d movements would work</p>
+
+[Super Mario Bros. Gameplay](https://youtu.be/rLl9XBg7wSs?si=glZOGr_8UN6eFzNU)
+
