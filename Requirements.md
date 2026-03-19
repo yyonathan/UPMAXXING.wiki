@@ -2,9 +2,6 @@
 
 ### The Images below will give you a visual and understanding of what our project is based on.
 
-***
-
-> > > > 
 - Doodle Jump is a great example since it has very similar structure to our game, just different game mechanics. Our game will have touch based movement controls whereas doodle jump has tilt based controls.
 
 <p align = "center">
