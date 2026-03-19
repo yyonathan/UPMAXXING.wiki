@@ -5,6 +5,7 @@ Our project will be to create a vertical jumping game that will have platforms t
 
 Team Leader: Yonathan Ordonez
 
+
 Team Members: 
 Jacob Aldana
 Dmitry Kim
