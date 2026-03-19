@@ -1,12 +1,17 @@
-Project Name: Vertical Jump Platform Game
+<p align = "center">
+     <h1>Project Name: Vertical Jump Platform Game</h1>
+</p>
 
-Overview:
+<h2>Overview:</h2>
+<p>
 Our project will be to create a vertical jumping game that will have platforms that will generate from top to bottom. The platforms will move in a downward motion and will require the player to jump on the platforms so that they don't fall out of view. If the player fails to move up and disappears from the user view, that means that they have lost and it will be game over.
+</p>
 
-Team Leader: Yonathan Ordonez
+
+>Team Leader: Yonathan Ordonez
 
 
-Team Members: 
+>Team Members: 
 Jacob Aldana, 
 Dmitry Kim, 
 Kaedin Thompson, 
