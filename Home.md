@@ -7,10 +7,10 @@ Team Leader: Yonathan Ordonez
 
 
 Team Members: 
-Jacob Aldana
-Dmitry Kim
-Kaedin Thompson
-Hoang Do
+Jacob Aldana, 
+Dmitry Kim, 
+Kaedin Thompson, 
+Hoang Do.
 
 
 
