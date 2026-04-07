@@ -1,4 +1,4 @@
-### Throughout the Creation of the MVP, as a group we encountered many different difficulties.
+### Throughout the Creation of the MVP these were some difficulties we faced.
 
 
 ***
