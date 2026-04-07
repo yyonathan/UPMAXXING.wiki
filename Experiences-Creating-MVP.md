@@ -4,7 +4,7 @@
 ***
 
 
-> When beginning some of our group members had no prior knowledge of Unity or C#, so we struggled to get accustomed to it as that was very new to us.
+> When beginning, some of our group members had no prior knowledge of Unity or C#, so we struggled to get accustomed to it as that was very new to us.
 
 > Some of the group members did have prior knowledge but it was with an older version of Unity and since then they had made major updates which were also hard to get accustomed to.
 
